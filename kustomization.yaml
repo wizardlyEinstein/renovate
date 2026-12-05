@@ -4,7 +4,7 @@ namespace: renovate
 
 images:
 - name: renovate/renovate 
-  newTag: 45.5.0 
+  newTag: 45.15.3 
 
 resources:
 - renovate.yaml
