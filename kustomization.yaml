@@ -8,6 +8,3 @@ images:
 
 resources:
 - renovate.yaml
-
-generators:
-- secrets.yaml
